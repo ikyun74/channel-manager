@@ -10,7 +10,8 @@ h2 { font-size: 20px; margin: 32px 0 8px; }
 h3 { font-size: 17px; margin: 22px 0 6px; }
 .lead { color: var(--muted); }
 .updated { color: var(--muted); font-size: 14px; }
-a { color: var(--accent); }
+a { color: var(--accent); overflow-wrap: anywhere; }
+[lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
 ul { padding-left: 22px; }
 li { margin: 4px 0; }
 .links li { margin: 6px 0; }
@@ -20,3 +21,4 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
 code { font-size: 14px; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
 th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+th:first-child { width: 36%; }

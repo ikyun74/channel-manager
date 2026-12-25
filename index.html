@@ -9,19 +9,26 @@
 <body>
 <main>
   <h1>몸이 좋아지는 습관 채널 관리</h1>
-  <p class="lead">A personal desktop tool used only by the owner of the YouTube channel
-    <b>몸이 좋아지는 습관</b> (<a href="https://www.youtube.com/@몸이좋아지는습관">@몸이좋아지는습관</a>).</p>
+  <p class="lead"><b>A YouTube channel management tool.</b> The Korean name means "Habits for a Healthier Body: Channel Manager". It is a
+    personal desktop tool used only by the owner of the YouTube channel <b>몸이 좋아지는 습관</b>
+    (<a href="https://www.youtube.com/@몸이좋아지는습관">@몸이좋아지는습관</a>).</p>
 
   <div class="badge">Uses YouTube API Services</div>
 
   <h2>What it does</h2>
   <ul>
     <li>Runs only on the channel owner's own Windows PC. It is not a public service and has no other users.</li>
-    <li>Reads the owner's channel statistics and public video statistics (YouTube Data API) to choose video topics.</li>
-    <li>Uploads videos that the owner has finished and approved to the owner's own channel — always as <b>private with a scheduled
-      publish time</b>, so the owner can stop them before they go public. It also sets the thumbnail, Korean captions,
-      playlist and the owner's own comment.</li>
-    <li>Never deletes videos or comments. All uploads are started and confirmed by the owner in the app.</li>
+    <li>Reads the owner's channel statistics and YouTube Analytics, and public video statistics, to choose video topics and improve the
+      owner's videos.</li>
+    <li>On the owner's own videos, adds Korean captions, a playlist and the owner's own comment, and corrects the title, description and
+      tags.</li>
+    <li>Collects viewers' comments and posts the owner's replies. Short replies to thanks, reviews and greetings are posted under the
+      owner's standing permission. Every other reply waits for the owner's confirmation.</li>
+    <li>Is run for the owner by Claude, an AI assistant made by Anthropic, which reads the app's reports and writes the replies.</li>
+    <li>Has an upload function that is <b>switched off until the app passes the YouTube API audit</b>. When it is on, it uploads only
+      videos that the owner has reviewed and approved — always as <b>private with a scheduled publish time</b>, so the owner can stop
+      them before they go public.</li>
+    <li>Never deletes videos or comments.</li>
   </ul>
 
   <h2>Policies</h2>
@@ -38,9 +45,12 @@
   <hr>
   <section lang="ko">
     <h2>한국어</h2>
-    <p><b>몸이 좋아지는 습관 채널 관리</b>는 유튜브 채널 '몸이 좋아지는 습관' 운영자 한 사람이 자기 PC에서만 쓰는 개인 프로그램입니다.
-      YouTube API 서비스를 사용해 내 채널 숫자와 공개 영상 숫자를 보고, 운영자가 확인한 영상을 운영자 채널에 <b>비공개 + 예약 공개</b>로
-      올립니다. 영상·댓글을 지우는 기능은 없습니다.
+    <p><b>몸이 좋아지는 습관 채널 관리</b>는 유튜브 채널 '몸이 좋아지는 습관'을 관리하는 개인 프로그램입니다. 일반에 제공하지 않으며, 채널 운영자 한 사람이 자기 윈도우 PC에서만
+      씁니다. 주제를 고르고 영상을 더 좋게 만들려고 YouTube API 서비스로 운영자의 채널 숫자와 시청 분석, 공개 영상 숫자를 봅니다. 운영자의
+      영상에 한국어 자막·재생목록·운영자 댓글을 붙이고 제목·설명란·태그를 고칩니다. 시청자 댓글을 모으고 운영자의 답글을 답니다. 감사·후기·인사에는 운영자가 미리 허락한 대로 짧은 답글을 달고,
+      그 밖의 답글은 운영자가 확인한 뒤에만 답니다. Anthropic의 AI 비서 Claude가 운영자 대신 앱을 돌리고, 보고를 읽고, 답글을 씁니다. 영상
+      올리기 기능은 유튜브 API 심사를 통과할 때까지 꺼 둡니다. 켜면 운영자가 확인하고 허락한 영상만 <b>비공개 + 예약 공개</b>로 올려서, 공개 전에 운영자가 멈출 수 있습니다. 영상·댓글을
+      지우는 기능은 없습니다.
       <a href="privacy.html#ko">개인정보 처리방침</a> · <a href="terms.html#ko">이용약관</a></p>
   </section>
 </main>
